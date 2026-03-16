@@ -24,14 +24,14 @@ body{
 }
 
 h1{
-    color: red;
+    color: rgb(27, 108, 72);
 }
 
 button{
     padding: 10px 20px;
     font-size: 16px;
     color: white;
-    background-color: red;
+    background-color: rgb(16, 134, 63);
     border: none;
     border-radius: 5px;
     cursor:pointer;
